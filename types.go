@@ -36,7 +36,7 @@ type Row struct {
 	Payload json.RawMessage // Includes plan, budget, input and output data.
 }
 
-type JourneyStarted struct {
+type JourneyStartPayload struct {
 	Plan        string          `json:"plan"`
 	Input       json.RawMessage `json:"input"`
 	PlanVersion int             `json:"plan_version"`
